@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Save Trey’s Contact</title>
+
+  <!-- This icon becomes the tile when users "Add to Home Screen" on iPhone -->
+  <link rel="apple-touch-icon" href="icon.png" />
+
+  <style>
+    :root {
+      --bg: #0a223f;
+      --fg: #ffffff;
+      --muted: #cbd5e1;
+      --accent: #007aff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(165deg, var(--bg) 0%, #0e2e5a 100%);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      padding: 32px;
+    }
+    .card {
+      width: min(560px, 100%);
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+    .top {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .top img {
+      width: 72px;
+      height: 72px;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    h1 {
+      font-size: 22px;
+      line-height: 1.2;
+      margin: 0 0 6px 0;
+    }
+    .sub { color: var(--muted); font-size: 14px; }
+    .actions { display: grid; gap: 12px; margin-top: 18px; }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 16px;
+    }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .hint {
+      margin-top: 18px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .hint strong { color: #e2e8f0; }
+    footer {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 12px;
+      color: #91a4bc;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="top">
+      <img src="icon.png" alt="Trey Swartz" />
+      <div>
+        <h1>Trey Swartz</h1>
+        <div class="sub">Director of Marketing · Athletik Group</div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <!-- vCard download -->
+      <a class="btn" href="trey.vcf" download>Download Contact (.vcf)</a>
+
+      <!-- Quick actions (replace with your real info if needed) -->
+      <div class="row">
+        <a class="btn" href="tel:+15555555555">Call</a>
+        <a class="btn" href="sms:+15555555555">Text</a>
+      </div>
+      <a class="btn" href="mailto:trey@example.com">Email</a>
+      <a class="btn" href="https://yourdomain.com" target="_blank" rel="noopener">Website</a>
+    </div>
+
+    <p class="hint">
+      To add this page to your iPhone Home Screen: open in Safari, tap <strong>Share</strong>, then choose <strong>Add to Home Screen</strong>.
+    </p>
+
+    <footer>
+      You can customize text, colors, and links by editing this HTML.
+    </footer>
+  </main>
+</body>
+</html>

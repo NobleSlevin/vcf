@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Swartz;Trey;;;
+FN:Trey Swartz
+ORG:Athletik Group
+TITLE:Director of Marketing
+TEL;TYPE=CELL:+1-555-555-5555
+EMAIL:trey@example.com
+URL:https://yourdomain.com
+ADR;TYPE=WORK:;;123 Main St;Fort Worth;TX;76102;USA
+END:VCARD
